@@ -33,8 +33,7 @@ cd ..
 python scripts/build-ui.py
 cd math-site
 npm ci
-npm run build
-npm test
+npm test  # Builds the Worker before running its tests.
 npm run dev
 ```
 
